@@ -1,8 +1,6 @@
 import java.io.Serializable;
 
 public class GameProgress implements Serializable {
-    //private static final long serialVersionUID = 1L;
-
     private int health;
     private int weapons;
     private int lvl;
@@ -23,4 +21,5 @@ public class GameProgress implements Serializable {
                 "lvl=" + lvl + ", " +
                 "distance=" + distance + '}';
     }
+
 }
